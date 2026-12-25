@@ -1,1 +1,17 @@
-# tau-csc-307
+# TAU-CSC 307 Holiday Assignment
+
+- Full name: Akinrinlola Akintomide Brown
+- Matric number: 24/10MSC028
+- Flutter version: 3.50.3 (DartPad)
+
+## App 1: Student Digital ID and Profile Card
+
+Profile screen with avatar, student details, contacts and a light/dark mode switch.
+
+*Light mode*
+
+![Light mode](app1_profile_card/screenshots/light.png)
+
+*Dark mode*
+
+![Dark mode](app1_profile_card/screenshots/dark.png)
