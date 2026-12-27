@@ -27,3 +27,15 @@ Converts temperature, length and weight, and calculates GPA on a 5-point scale.
 **CGPA calculator**
 
 ![CGPA calculator](app2_unit_converter/screenshots/cgpa.PNG)
+
+## App 3: Personal Expense and Budget Tracker
+
+Tracks income and expenses, with filtering, a date picker and swipe-to-delete with Undo.
+
+**Home screen**
+
+![Home screen](app3_expense_tracker/screenshots/home.PNG)
+
+**Add transaction**
+
+![Add transaction](app3_expense_tracker/screenshots/add.PNG)
