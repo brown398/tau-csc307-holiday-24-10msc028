@@ -15,3 +15,15 @@ Profile screen with avatar, student details, contacts and a light/dark mode swit
 *Dark mode*
 
 ![Dark mode](app1_profile_card/screenshots/dark.png)
+
+## App 2: Smart Unit and CGPA Calculator
+
+Converts temperature, length and weight, and calculates GPA on a 5-point scale.
+
+**Converter**
+
+![Converter](app2_unit_converter/screenshots/converter.PNG)
+
+**CGPA calculator**
+
+![CGPA calculator](app2_unit_converter/screenshots/cgpa.PNG)
