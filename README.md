@@ -39,3 +39,15 @@ Tracks income and expenses, with filtering, a date picker and swipe-to-delete wi
 **Add transaction**
 
 ![Add transaction](app3_expense_tracker/screenshots/add.PNG)
+
+## App 4: Offline Notes and Task Manager
+
+Create, edit, delete, pin, complete and search notes. Notes are saved with shared_preferences. Built and tested on FlutLab.
+
+**Notes list**
+
+![Notes list](app4_notes_app/screenshots/notes.PNG)
+
+**New note**
+
+![New note](app4_notes_app/screenshots/new_note.PNG)
