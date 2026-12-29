@@ -1,0 +1,9 @@
+name: app4_notes_app
+environment:
+  sdk: ^3.0.0
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+flutter:
+  uses-material-design: true
